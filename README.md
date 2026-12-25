@@ -14,24 +14,26 @@ Play as the Legendary Super Saiyan with three costumes, English and Japanese voi
 
 ### Co-op DX Controls
 
-The button names match the bindings in Co-op DX. To use Kid Goku’s layout, turn on **Kid Goku Controls** in Broly’s mod menu. You can switch to **Japanese Voice** there too.
+The button names match the bindings in Co-op DX. You can switch to **Japanese Voice** in Broly's mod menu.
 
-| Move | Default | Kid Goku Controls |
-| --- | --- | --- |
-| Rush combo | Tap B repeatedly | Tap B repeatedly |
-| Lariat | Run and press B | Run and press B |
-| Grab a small enemy | B nearby | B nearby |
-| Smash or drop a grabbed enemy | B to smash, A to let go | B to smash, A to let go |
-| Ki blast | Tap Y | Hold B past the first punch, then release |
-| Giant ki ball | Hold Y, then release | Keep holding B, then release |
-| Power up | Hold X on the ground | Hold X on the ground |
-| Start or end flight | X in the air | Y on the ground or in the air |
-| Climb in flight | Hold A | Hold A |
-| Fire in the air | Y | X |
-| Slam | Z in the air | Z in the air |
-| Taunt | D-pad Up while idle | D-pad Up while idle |
+| Move | Button |
+| --- | --- |
+| Rush combo | Tap B repeatedly |
+| Lariat | Run and press B |
+| Charge | Run and hold B |
+| Grab someone small by the head | B nearby |
+| Smash or drop them | B to smash, A to let go |
+| Pick up and hurl a penguin | B, then B again |
+| Ki blast | Tap Y, standing, running or in the air |
+| Giant ki ball | Stand and hold Y, then release |
+| Power up | Hold X on the ground |
+| Fly | A in the air, or X |
+| Rise, dive, ram, drop | While flying: A, Z, B, X |
+| Slam | Z in the air |
+| Talk or read | A |
+| Taunt | D-pad Up while idle |
 
-On a controller without X and Y, bind them to spare buttons in **Options → Controls**. The default keyboard bindings are I for X and M for Y.
+Everyone can be beaten, and nobody's star is lost when they are. Any door can be blown open. On a controller without X and Y, bind them to spare buttons in **Options → Controls**. The default keyboard bindings are I for X and M for Y.
 
 ## Standalone N64 Patch
 
