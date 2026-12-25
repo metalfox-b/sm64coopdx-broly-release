@@ -43,18 +43,23 @@ Apply [Broly.bps](https://github.com/metalfox-b/sm64coopdx-broly-release/release
 
 | Move | Button |
 | --- | --- |
-| Punch combo | Tap B |
+| Rush combo | Tap B repeatedly |
 | Lariat | Run and press B |
 | Charge | Run and hold B |
+| Grab someone small by the head | B nearby |
+| Smash or drop them | B to smash, A to let go |
 | Pick up and hurl a penguin | B, then B again |
 | Ki blast | Tap D-pad Left or Right, standing, running or in the air |
 | Giant ki ball | Stand and hold D-pad Left or Right, then release |
 | Power up | Hold D-pad Down on the ground |
 | Fly | A in the air, or L |
 | Rise, dive, ram, drop | While flying: A, Z, B, L |
+| Turn the camera in flight | C buttons |
 | Slam | Z in the air |
 | Taunt | D-pad Up while idle |
+| Change costume | D-pad Left or Right on the pause screen |
+| English or Japanese voice | D-pad Up on the pause screen |
 
-Every boss can be beaten with fists or ki, and any door can be blown open. The 1.1.0 patch also runs at the game's full 30 frames per second. The 1.0.0 patch ran at about half speed.
+The patch has the moves, voices, battle sounds, three costumes, effects and camera of the Co-op DX mod, for one player, at the game's full 30 frames per second. The effects use fewer triangles. Online play and Character Select need Co-op DX.
 
-This single-player version uses one costume, simplified effects, and the original game's voices. Tested in Mupen64Plus-Next. Real hardware and a full playthrough are unverified.
+Tested in Mupen64Plus-Next. Real hardware and a full playthrough are unverified.
