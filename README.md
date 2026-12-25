@@ -39,6 +39,22 @@ Everyone can be beaten, and nobody's star is lost when they are. Any door can be
 
 Apply [Broly.bps](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly.bps) to your own clean US Super Mario 64 ROM (8 MiB, big-endian `.z64`) with a BPS patcher. Save the result as a new file and enable the 8 MB Expansion Pak. No ROM is included.
 
-Press **B** to punch or run and press **B** for a lariat. Tap **D-pad Left or Right** for a ki blast or hold and release for a giant blast. Hold **D-pad Down** to power up, or tap **Up** while idle to taunt. In the air, hold **L** to fly, add **A** to climb, or press **Z** to slam.
+### N64 Controls
+
+| Move | Button |
+| --- | --- |
+| Punch combo | Tap B |
+| Lariat | Run and press B |
+| Charge | Run and hold B |
+| Pick up and hurl a penguin | B, then B again |
+| Ki blast | Tap D-pad Left or Right, standing, running or in the air |
+| Giant ki ball | Stand and hold D-pad Left or Right, then release |
+| Power up | Hold D-pad Down on the ground |
+| Fly | A in the air, or L |
+| Rise, dive, ram, drop | While flying: A, Z, B, L |
+| Slam | Z in the air |
+| Taunt | D-pad Up while idle |
+
+Every boss can be beaten with fists or ki, and any door can be blown open. The 1.1.0 patch also runs at the game's full 30 frames per second. The 1.0.0 patch ran at about half speed.
 
 This single-player version uses one costume, simplified effects, and the original game's voices. Tested in Mupen64Plus-Next. Real hardware and a full playthrough are unverified.
