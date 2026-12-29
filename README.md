@@ -4,6 +4,21 @@ Created by **Super64app** • [Super64](https://super64.app/#download)
 
 [Co-op DX Mod](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly.zip) · [Standalone N64 Patch](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly.bps) · [N64 Setup and Controls](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly-N64.txt)
 
+## New in 1.2.1
+
+- Fixed a bug where turning on Broly with a lot of other mods could make every character lose some of their moves. If you also use [SSJ4 Goku](https://github.com/metalfox-b/sm64coopdx-ssj4-goku-release/releases/latest), update both.
+
+Only the Co-op DX mod changed. The N64 patch is the same as in 1.2.0.
+
+## New in 1.2.0
+
+- A new ending: Broly blows up the castle, and then every scene in the credits.
+- Walls, hills and the castle break open for real, and platforms, logs, clockwork and trees break too.
+- He hovers upright instead of hunched over.
+- Fixes: sliding, the basement key door, low ceilings and the camera in tight rooms.
+
+Both the Co-op DX mod and the N64 patch have all of it.
+
 ## Co-op DX Character Select
 
 Play as the Legendary Super Saiyan with three costumes, English and Japanese voices, and animations from Dragon Ball Z: Budokai Tenkaichi 3.
