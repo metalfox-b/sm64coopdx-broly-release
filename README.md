@@ -33,7 +33,7 @@ The button names match the bindings in Co-op DX. You can switch to **Japanese Vo
 | Talk or read | A |
 | Taunt | D-pad Up while idle |
 
-Everyone can be beaten, and nobody's star is lost when they are. Any door can be blown open. On a controller without X and Y, bind them to spare buttons in **Options → Controls**. The default keyboard bindings are I for X and M for Y.
+Everyone can be beaten, and nobody's star is lost when they are. Any door can be blown open. Walls, hills and the castle itself break: ram, charge or blast one and it leaves a real hole you can walk or fly into, for everyone in the room. Platforms, logs, clockwork and trees break too, and the giant ki ball takes the top off the pyramid. Everything comes back when you re-enter the level, and what a player is standing on never breaks. Finish the game as Broly and the ending and credits are his. On a controller without X and Y, bind them to spare buttons in **Options → Controls**. The default keyboard bindings are I for X and M for Y.
 
 ## Standalone N64 Patch
 
@@ -60,6 +60,6 @@ Apply [Broly.bps](https://github.com/metalfox-b/sm64coopdx-broly-release/release
 | Change costume | D-pad Left or Right on the pause screen |
 | English or Japanese voice | D-pad Up on the pause screen |
 
-The patch has the moves, voices, battle sounds, three costumes, effects and camera of the Co-op DX mod, for one player, at the game's full 30 frames per second. The effects use fewer triangles. Online play and Character Select need Co-op DX.
+The patch has the moves, voices, battle sounds, three costumes, effects, camera, breakable levels and ending of the Co-op DX mod, for one player, at the game's full 30 frames per second. It can drop a few frames as a wall breaks. The effects use fewer triangles, and an area takes fewer holes than in the mod. Online play and Character Select need Co-op DX.
 
 Tested in Mupen64Plus-Next. Real hardware and a full playthrough are unverified.
