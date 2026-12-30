@@ -4,6 +4,12 @@ Created by **Super64app** • [Super64](https://super64.app/#download)
 
 [Co-op DX Mod](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly.zip) · [Standalone N64 Patch](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly.bps) · [N64 Setup and Controls](https://github.com/metalfox-b/sm64coopdx-broly-release/releases/latest/download/Broly-N64.txt)
 
+## New in 1.2.2
+
+- Fixed a bug where Broly could freeze in the air when you tried to fly, if you had a lot of other mods on. If you also use [SSJ4 Goku](https://github.com/metalfox-b/sm64coopdx-ssj4-goku-release/releases/latest), update both.
+
+Only the Co-op DX mod changed. The N64 patch is the same as in 1.2.0.
+
 ## New in 1.2.1
 
 - Fixed a bug where turning on Broly with a lot of other mods could make every character lose some of their moves. If you also use [SSJ4 Goku](https://github.com/metalfox-b/sm64coopdx-ssj4-goku-release/releases/latest), update both.
